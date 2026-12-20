@@ -31,8 +31,8 @@ This project designs and develops an **intelligent, proactive, and explainable C
 The system now implements a full **hybrid cascade pipeline**, combining supervised classification, deep anomaly detection, unsupervised clustering, explainability, and natural language reporting into a single end-to-end CTI workflow.
 
 <div align="center">
-
-**CICIDS2017 → XGBoost → Denoising Autoencoder → KMeans / DBSCAN → SHAP → NLP Report → SHA-256 Hashing → MySQL → Streamlit Dashboard**
+  
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/bilall2003/predictive-analysis-of-cti-using-blockchain-security-sha256-?utm_source=readme&utm_medium=badge)
 
 </div>
 
