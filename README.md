@@ -186,42 +186,7 @@ Each confirmed attack record — whether flagged by XGBoost (known) or the Autoe
 
 ## 🧩 Full Hybrid Pipeline Flow
 
-```
-CICIDS2017 CSV
-      │
-      ▼
- ┌─────────────┐
- │  XGBoost    │  → Known attack classification (14 classes)
- └─────┬───────┘
-       ▼
- ┌─────────────┐
- │     DAE     │  → Zero-day / anomaly detection
- └─────┬───────┘
-       ▼
- ┌─────────────────┐
- │ KMeans / DBSCAN │  → Cluster anomalous behavior
- └─────┬───────────┘
-       ▼
- ┌─────────────┐
- │    SHAP     │  → Explainability
- └─────┬───────┘
-       ▼
- ┌─────────────┐
- │     NLP     │  → Human-readable threat report
- └─────┬───────┘
-       ▼
- ┌─────────────┐
- │  SHA-256    │  → Hash attack records only
- └─────┬───────┘
-       ▼
- ┌─────────────┐
- │   MySQL     │  → Persistent storage
- └─────┬───────┘
-       ▼
- ┌─────────────┐
- │  Streamlit  │  → Real-time analyst dashboard
- └─────────────┘
-```
+[![Architecture diagram of bilall2003/predictive-analysis-of-cti-using-blockchain-security-sha256-](https://gitdiagram.com/bilall2003/predictive-analysis-of-cti-using-blockchain-security-sha256-/diagram.png)](https://gitdiagram.com/bilall2003/predictive-analysis-of-cti-using-blockchain-security-sha256-?utm_source=readme&utm_medium=picture)
 
 ---
 
